@@ -1,0 +1,8 @@
+[project]
+name = "gitactions-docker"
+version = "0.1.0"
+description = "Página web simples para aprender deploy com GitHub Actions e Docker"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = []
+

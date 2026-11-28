@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meu primeiro deploy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: #eef2f7;
+        color: #172033;
+      }
+
+      main {
+        width: min(100%, 620px);
+        padding: clamp(32px, 7vw, 64px);
+        background: white;
+        border: 1px solid #dce3ed;
+        border-radius: 24px;
+        box-shadow: 0 18px 55px rgba(25, 42, 72, .09);
+      }
+
+      .tag {
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: #e9f5ef;
+        color: #17623b;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 28px 0 16px;
+        font-size: clamp(36px, 7vw, 56px);
+        line-height: 1.08;
+        letter-spacing: -.04em;
+      }
+
+      p {
+        margin: 0;
+        color: #526078;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      code {
+        padding: 3px 6px;
+        border-radius: 5px;
+        background: #f0f3f8;
+        color: #253b61;
+        font-size: .88em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="tag">Docker + GitHub Actions</span>
+      <h1>Meu primeiro deploy</h1>
+      <p>Esta página está rodando em um contêiner Docker. Edite este arquivo, faça um push e acompanhe a mudança aqui.</p>
+    </main>
+  </body>
+</html>
