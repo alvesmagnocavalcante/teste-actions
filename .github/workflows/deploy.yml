@@ -2,7 +2,7 @@ name: Publicar no Docker local
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:

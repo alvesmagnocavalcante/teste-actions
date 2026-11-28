@@ -1,6 +1,6 @@
 # Mini projeto de GitHub Actions com Docker
 
-Cada push na branch `master` dispara [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). O workflow baixa o código, executa `docker compose up --build -d` nesta máquina e confirma que a página responde em `http://localhost:8000/`. Edite o texto em `index.html` para observar uma atualização.
+Cada push na branch `main` dispara [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). O workflow baixa o código, executa `docker compose up --build -d` nesta máquina e confirma que a página responde em `http://localhost:8000/`. Edite o texto em `index.html` para observar uma atualização.
 
 ## 1. Testar localmente
 
@@ -14,13 +14,13 @@ docker compose down
 
 ## 2. Conectar o repositório ao GitHub
 
-Crie um repositório **privado** no GitHub e configure-o como remoto deste projeto. Faça o primeiro commit e push para `master`. Por exemplo, substituindo `SEU_USUARIO` pelo seu usuário:
+Crie um repositório **privado** no GitHub e configure-o como remoto deste projeto. Faça o primeiro commit e push para `main`. Por exemplo, substituindo `SEU_USUARIO` pelo seu usuário:
 
 ```bash
 git add .
 git commit -m "Criar exemplo de deploy com GitHub Actions"
 git remote add origin git@github.com:SEU_USUARIO/gitactions-docker.git
-git push -u origin master
+git push -u origin main
 ```
 
 O primeiro push vai deixar o job aguardando até que o runner seja configurado.
@@ -45,6 +45,6 @@ git push
 
 Ao terminar o workflow, recarregue `http://localhost:8000/`. O GitHub executa o workflow no runner local. A linha `docker compose ... up --build -d` reconstrói a imagem e recria o contêiner com o código do push.
 
-O runner precisa estar ligado para receber os jobs. Como ele executa comandos nesta máquina e tem acesso ao Docker, use este exemplo em um repositório privado e controle quem pode enviar código à branch `master`.
+O runner precisa estar ligado para receber os jobs. Como ele executa comandos nesta máquina e tem acesso ao Docker, use este exemplo em um repositório privado e controle quem pode enviar código à branch `main`.
 
 [Documentação para adicionar um runner self-hosted](https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/add-runners)
